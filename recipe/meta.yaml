@@ -1,5 +1,5 @@
 {% set name = "python-openstackclient" %}
-{% set version = "10.6.0" %}
+{% set version = "10.7.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: abca80ab04e40c3045dcedeff55620b58ceb1a5cdb96f437be79f4add64d11b6
+  sha256: 91e13a6851459921feab9762ddf5dc697cad344f88b36d61a22140a3713e6291
 
 build:
   number: 0
